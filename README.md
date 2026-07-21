@@ -1,6 +1,6 @@
 # UniNet — University Social Network
 
-A simple full-stack social networking web app for university students, teachers, and admins.
+A simple full-stack social networking web app for university students, teachers and admins.
 
 **Stack:** React + Vite (frontend) · Node.js + Express (backend) · MySQL (database, via XAMPP/phpMyAdmin)
 
